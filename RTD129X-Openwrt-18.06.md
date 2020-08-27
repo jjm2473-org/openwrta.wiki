@@ -88,3 +88,9 @@
 ![无线网络信息](https://cdn.jsdelivr.net/gh/jjm2473/jjm2473.github.io@master/assets/images/image-20200827001924371.png)
 
 ![无线网络信息](https://cdn.jsdelivr.net/gh/jjm2473/jjm2473.github.io@master/assets/images/image-20200827002008126.png)
+
+## 开发
+
+* 源码 [https://github.com/jjm2473/openwrt/tree/openwrt-18.06](https://github.com/jjm2473/openwrt/tree/openwrt-18.06)
+* 编译说明 [https://github.com/jjm2473/openwrt/wiki/Home](https://github.com/jjm2473/openwrt/wiki/Home)
+
