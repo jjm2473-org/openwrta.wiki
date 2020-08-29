@@ -75,7 +75,7 @@
 #### OpenwRTA 18.06 R20.08.29
 ```
 本版只是更新了transmission-web-control-over，可在软件包页面刷新软件列表并安装此软件包，无需升级固件
-1. 更新transmission-web-control-over，支持查看BT下载文件块状态
+1. 更新transmission-web-control-over，支持查看BT下载文件块状态 https://github.com/jjm2473/openwrt/wiki/Transmission%E4%B8%B2%E6%B5%81%EF%BC%88%E8%BE%B9%E4%B8%8B%E8%BE%B9%E6%92%AD%EF%BC%89
 ```
 
 * [Z9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.8/targets/realtek/rtd129x/openwrt-18.06-snapshot-r0-44dec23-realtek-rtd129x-zidoo-z9s-squashfs.ota.zip) （sha256sum： 7bc5a156ef95cb2fc7893172cd8010128531c433492f13484dd730c31eee851c ）
