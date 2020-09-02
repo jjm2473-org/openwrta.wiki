@@ -5,8 +5,11 @@
 挂载SMB:
 `mount -t cifs -o username=Everyone,uid=1023,gid=1023 //192.168.1.1/Disk_sda1 /mnt/smb`
 
-挂载NFS:
+在OpenWRT中挂载NFS:
 `mount -t nfs 192.168.1.1:/mnt/sda1 /mnt/nfs`
+
+在Debian等Linux系统中挂载NFS:
+`mount -t nfs4 -o vers=3 192.168.1.1:/mnt/sda1 /mnt/nfs`
 
 ### OpenWRT中自动挂载
 1. 打开OpenWRT管理页面, 进入“`系统`”-“`挂载点`”配置页面
