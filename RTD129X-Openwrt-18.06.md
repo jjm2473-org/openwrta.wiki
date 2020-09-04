@@ -72,6 +72,15 @@
 
 ## 下载
 
+#### OpenwRTA 18.06 R20.09.04
+```
+本版只是给X9S增加了NFS共享支持，Z9S用户可忽略
+```
+
+* [Z9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.8/targets/realtek/rtd129x/openwrt-18.06-snapshot-r0-d115b13-realtek-rtd129x-zidoo-z9s-squashfs.ota.zip) （sha256sum： 5a599cf075de32a413f6ad2069d7da85f99e348d34643a06905e42c93fd6dac9 ）
+* [X9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.8/targets/realtek/rtd129x/openwrt-18.06-snapshot-r0-d115b13-realtek-rtd129x-zidoo-x9s-squashfs.ota.zip) （sha256sum： c102e03e9c9090d4a0cd3703b44002bfa4e554a1a8b9fbcfd911a79e2a58b1bd ）
+
+
 #### OpenwRTA 18.06 R20.08.29
 ```
 本版只是更新了transmission-web-control-over，可在软件包页面刷新软件列表并安装此软件包，无需升级固件
