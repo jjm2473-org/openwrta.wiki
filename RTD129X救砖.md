@@ -37,7 +37,7 @@ fwtable签名已经恢复了，现在可以按照官方的强刷教程刷机，�
 准备一个2GB以上的U盘，如果不是FAT32格式则格式化成FAT32。
 
 如果你能走到这一步，肯定已经尝试过官方的强刷教程了（ 例如 [X9S](https://www.zidoo.tv/Support/support_guide/guide_target/1vhOLOoLZ3NKKmVViAFMcQ%3D%3D.html)，[Z9S](https://www.zidoo.tv/Support/support_guide/guide_target/GAi8Kohb5eLeq7k9e%5Bld%5D3ulg%3D%3D.html) ），相信你已经有`install.img`。
-install.img实际是一个TAR打包文件，解开以后把其中的`bluecore.audio`，`emmc.uImage`，`rescue.emmc.dtb`，`rescue.root.emmc.cpio.gz_pad.img`复制到U盘根目录，将`install.img`也放到U盘根目录。
+`install.img`实际是一个TAR打包文件，解开以后把其中的`bluecore.audio`，`emmc.uImage`，`rescue.emmc.dtb`，`rescue.root.emmc.cpio.gz_pad.img`复制到U盘根目录，将`install.img`也放到U盘根目录。
 
 确认下U盘根目录现在至少应该有这些文件：
 
