@@ -20,4 +20,4 @@ make V=s -j8
 
 ### Remote build
 The project has integrated with [GitHub Actions](https://github.com/features/actions), it will be built automatically when you push the changes. For details, please see .github/workflows/ci.yml 
-(Thanks to [Actions-OpenWrt](https://github.com/P3TERX/Actions-OpenWrt))
+(Thanks to [P3TERX](https://github.com/P3TERX) for his [Actions-OpenWrt](https://github.com/P3TERX/Actions-OpenWrt))
