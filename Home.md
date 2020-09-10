@@ -1,6 +1,6 @@
 Welcome to the openwrt wiki!
 
-本项目是适合RTD129X使用的Openwrt，已经测试过的设备包括： Zidoo Z9S，小睿云（刷了X9S固件）
+本项目是适合RTD129X使用的Openwrt，已经测试过的设备包括： Zidoo Z9S/X9S，小睿云（刷了X9S固件）
 
 ### 编译
 
