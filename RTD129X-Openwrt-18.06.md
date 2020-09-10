@@ -132,3 +132,13 @@
 * 源码 [https://github.com/jjm2473/openwrt/tree/openwrt-18.06](https://github.com/jjm2473/openwrt/tree/openwrt-18.06)
 * 编译说明 [https://github.com/jjm2473/openwrt/wiki/Home](https://github.com/jjm2473/openwrt/wiki/Home)
 
+
+## 致谢
+
+* https://github.com/openwrt/openwrt
+* https://github.com/coolsnowwolf/lede
+* https://github.com/P3TERX/Actions-OpenWrt
+* https://github.com/unfs3/unfs3
+* https://github.com/transmission/transmission
+* https://github.com/ronggang/transmission-web-control
+* https://github.com/BPI-SINOVOIP/BPI-W2-bsp
