@@ -21,4 +21,5 @@ make V=s -j8
 ```
 
 #### 远程编译
-项目已经集成Actions编译，只要推送变更就会自动编译，还可以配置编译完放进另一个仓库，详情请看 .github/workflows/ci.yml
+项目已经集成Actions编译，只要推送变更就会自动编译，还可以配置编译完放进另一个仓库，详情请看 .github/workflows/ci.yml 
+（感谢[P3TERX](https://github.com/P3TERX)和他的[Actions-OpenWrt](https://github.com/P3TERX/Actions-OpenWrt)）
