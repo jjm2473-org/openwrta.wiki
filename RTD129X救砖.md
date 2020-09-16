@@ -150,7 +150,7 @@ fwtable签名已经恢复了，现在可以按照官方的强刷教程刷机，�
 * [hwsetting.bin](https://cdn.jsdelivr.net/gh/jjm2473/jjm2473.github.io@master/assets/files/z9s_hwsetting.bin)
 
 
-## USB刷机
+## USB线刷
 
 参考 
 * [https://www.cnx-software.com/2017/03/16/how-to-reinstall-android-firmware-on-realtek-rtd1295-tv-boxes/](https://www.cnx-software.com/2017/03/16/how-to-reinstall-android-firmware-on-realtek-rtd1295-tv-boxes/)
