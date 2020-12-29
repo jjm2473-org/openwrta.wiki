@@ -74,7 +74,32 @@
 
 
 
+## 重置OpenwRTA
+如果OpenwRTA配置错误，导致一些问题，想要重置到默认设置，请参考此节。
+
+首先尝试在Android系统里面进行重置，跟重置官方RtkWRT一样，不赘述。
+
+其次，如果Android系统无法进入，那么
+1. 下载 [reset_openwrta.img](https://cdn.jsdelivr.net/gh/jjm2473/jjm2473.github.io@master/assets/files/reset_openwrta.img) ，重命名为install.img，放在U盘根目录。
+2. 把设备关机，插上准备好的U盘，顶住reset键，开机，待前面板显示“HELLO”就可以松开reset键，大概几秒钟后就重置完并自动重启了（屏幕上不会提示进度）。
+
+PS：这个操作只会重置OpenwRTA，不会影响到Android，如果Android系统的配置导致无法进入系统，请参考官方强刷教程。
+
+
+
 ## 下载
+
+#### OpenwRTA 18.06 R20.12.28
+```
+1. 升级到18.06.9
+2. 挂载磁盘前等待30秒
+3. 修复“挂载SMB网络共享”APP
+4. 软件库NBD升级到3.20
+```
+
+* [Z9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.9/targets/realtek/rtd129x/openwrta-18.06-snapshot-r201228-fc769b26-realtek-rtd129x-zidoo-z9s-squashfs.ota.zip) （sha256sum： 54bb9e159133ae4b111c3e6c82468d50937c4cdbac3afc533f0fd88f9996d335 ）
+* [X9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.9/targets/realtek/rtd129x/openwrta-18.06-snapshot-r201228-fc769b26-realtek-rtd129x-zidoo-x9s-squashfs.ota.zip) （sha256sum： 43e54bffa8e0d64a1059feab1d9bbbfda0388c85e7749e7e5764f8190b1a6e84 ）
+
 
 #### OpenwRTA 18.06 R20.10.10
 ```
