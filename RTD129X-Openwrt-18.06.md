@@ -89,6 +89,18 @@ PS：这个操作只会重置OpenwRTA，不会影响到Android，如果Android�
 
 ## 下载
 
+#### OpenwRTA 18.06 R21.03.20
+```
+1. 后台页面支持恢复出厂设置（只针对OpenwRTA）
+2. 修复重置以后启动失败的问题 [#14](https://github.com/jjm2473/openwrt/issues/14)
+
+```
+如果之前重置已经导致无法进入系统，请同时按[这个教程](#重置openwrta)刷入重置包（需重新下载重置包）
+
+* [Z9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.9/targets/realtek/rtd129x/openwrta-18.06-snapshot-r210320-1315131e-realtek-rtd129x-zidoo-z9s-squashfs.ota.zip) （sha256sum： 62d877874de21dd43efe3f774ba637eb54317140aa482e8211b4a7e414896588 ）
+* [X9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.9/targets/realtek/rtd129x/openwrta-18.06-snapshot-r210320-1315131e-realtek-rtd129x-zidoo-x9s-squashfs.ota.zip) （sha256sum： 5ec960c81d6b73c5ce6c09aca87fa8e3f30401ca52331f62abc7ad95d2f1ba80 ）
+
+
 #### OpenwRTA 18.06 R20.12.28
 ```
 1. 升级到18.06.9
