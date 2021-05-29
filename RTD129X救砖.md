@@ -155,8 +155,7 @@ fwtable签名已经恢复了，现在可以按照官方的强刷教程刷机，�
 参考 
 * [https://www.cnx-software.com/2017/03/16/how-to-reinstall-android-firmware-on-realtek-rtd1295-tv-boxes/](https://www.cnx-software.com/2017/03/16/how-to-reinstall-android-firmware-on-realtek-rtd1295-tv-boxes/)
 * [http://www.bee-link.com/forum.php?mod=viewthread&tid=1667](http://www.bee-link.com/forum.php?mod=viewthread&tid=1667)
-
-此方案未验证过，也可能不是所有机型都适用
+* [http://wiki.banana-pi.org/Getting_Started_with_W2#Install_Android_image](http://wiki.banana-pi.org/Getting_Started_with_W2#Install_Android_image)
 
 
 
