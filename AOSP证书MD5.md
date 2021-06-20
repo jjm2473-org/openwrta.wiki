@@ -20,3 +20,18 @@
   "verity": "DB:18:D3:11:F5:07:48:95:95:B5:A4:50:BB:2D:C4:95"
 }
 ```
+
+从OTA包计算证书MD5：
+```shell
+unzip -p OTA.zip META-INF/CERT.RSA | openssl pkcs7 -inform DER -print_certs | openssl x509 -fingerprint -md5 -noout
+```
+
+从AOSP代码计算证书MD5：
+```shell
+mkdir security
+pushd security
+wget https://android.googlesource.com/platform/build/+archive/refs/heads/master/target/product/security.tar.gz
+tar -xzf security.tar.gz
+ls *.x509.pem | xargs -n1 sh -c 'printf "%s  " "$0" ; openssl x509 -fingerprint -md5 -noout -inform PEM -in $0'
+popd >/dev/null
+```
