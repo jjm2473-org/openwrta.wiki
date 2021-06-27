@@ -31,6 +31,10 @@
 除了这些，由于Android系统同时在运行，Android系统定义的部分权限会影响到Openwrt，Android是通过GID（准确来说是supplementary group IDs）来管理权限的，这也就导致了在RtkWRT中部分软件必须以某个特定UID或GID运行才正常。OpenwRTA修改了libc以自动赋予进程网络访问权限和外部存储设备读取权限，不必再纠结UID和GID的选择。（如果某进程绕过libc进行系统调用，丢弃自己的权限，那我也没办法）
 
 
+## 注意事项
+1. 网络相关的配置应该在Android系统里面进行，请勿在OpenwRTA里面修改，配置错误可能导致网络无法访问，严重时可能导致循环重启。
+2. 使用WIFI的用户需要在安卓里面安装一个APK，用来通知OpenwRTA更新DNS，[点此下载APK](https://github.com/jjm2473/RealtekOpenwrtDNS/releases)
+
 
 ## 安装
 
@@ -200,6 +204,10 @@ LUCI增加更多语言
 
 * 源码 [https://github.com/jjm2473/openwrt/tree/openwrt-18.06](https://github.com/jjm2473/openwrt/tree/openwrt-18.06)
 * 编译说明 [https://github.com/jjm2473/openwrt/wiki/Home](https://github.com/jjm2473/openwrt/wiki/Home)
+
+
+## 题外话
+Realtek官方的Android开启USB调试模式后重启，USB调试模式会失效，可以安装[这个APK](https://github.com/jjm2473/RealtekAdbdAuto/releases)解决
 
 
 ## 致谢
