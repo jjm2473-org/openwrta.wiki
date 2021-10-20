@@ -207,8 +207,8 @@ LUCI增加更多语言
 
 
 ## 题外话
-Realtek官方的Android开启USB调试模式后重启，USB调试模式会失效，可以安装[这个APK](https://github.com/jjm2473/RealtekAdbdAuto/releases)解决
-
+* Realtek官方的Android开启USB调试模式后重启，USB调试模式会失效，可以安装[这个APK](https://github.com/jjm2473/RealtekAdbdAuto/releases)解决
+* Realtek官方的Android使用WIFI连接时，同设备的Openwrt下的DNS会出错，可以安装[这个APK](https://github.com/jjm2473/RealtekOpenwrtDNS/releases)解决
 
 ## 致谢
 
