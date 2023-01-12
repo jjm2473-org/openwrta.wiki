@@ -93,6 +93,16 @@ PS：这个操作只会重置OpenwRTA，不会影响到Android，如果Android�
 
 ## 下载
 
+#### OpenwRTA 18.06 R23.01.12
+```
+1. 升级SSL库，以解决[Let’s Encrypt 的证书问题](https://letsencrypt.org/docs/dst-root-ca-x3-expiration-september-2021/)
+
+```
+
+* [Z9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.9/targets/realtek/rtd129x/oopenwrta-18.06-snapshot-r230112-afe21fff-realtek-rtd129x-zidoo-z9s-squashfs.ota.zip) （sha256sum： e3692d3059b5efc65e7fcb4892039e9f34423add1ddd358174674d35ea1107e8 ）
+* [X9S](https://github.com/jjm2473/cdn/raw/master/openwrt/release/18.06.9/targets/realtek/rtd129x/openwrta-18.06-snapshot-r230112-afe21fff-realtek-rtd129x-zidoo-x9s-squashfs.ota.zip) （sha256sum： 51fe5703573c6e928a6caa536305a8e227868a712eedfd770eea85d391922e1f ）
+
+
 #### OpenwRTA 18.06 R21.03.20
 ```
 1. 后台页面支持恢复出厂设置（只针对OpenwRTA）
